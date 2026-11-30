@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подборки — Киносфера</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=PT+Serif:wght@700&display=swap">
+    <link rel="stylesheet" href="catalog.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a class="logo" href="../home/home.html">
+                <div class="logo-icon"><img src="../img/logo.svg" alt="" width="24" height="24"></div>
+                <div class="logo-text">Киносфера <small>онлайн-зал</small></div>
+            </a>
+            <button class="burger" type="button">☰</button>
+            <nav class="nav">
+                <ul class="menu">
+                    <li><a href="../home/home.html">Главная</a></li>
+                    <li><a href="../catalog/catalog.html" class="active">Подборки</a></li>
+                    <li><a href="../rooms/rooms.html">Комнаты</a></li>
+                    <li><a href="../profile/profile.html">Профиль</a></li>
+                </ul>
+            </nav>
+            <div class="header-tools">
+                <a class="button button-teal" href="../rooms/rooms.html"><img src="../img/group.svg" alt="" width="16" height="12"> Создать комнату</a>
+                <a href="../profile/profile.html"><img class="avatar" src="../img/avatar.jpg" alt="Ваш профиль" width="36" height="36"></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container main">
+        <section>
+            <div class="section-head">
+                <h2 class="title">Новинки и горячие премьеры</h2>
+                <form class="search">
+                    <input name="query" type="text" placeholder="Фильм, жанр или актёр">
+                    <button type="submit"><img src="../img/search.svg" alt="Найти" width="14" height="14"></button>
+                </form>
+            </div>
+            <p class="search-empty hide">Ничего не найдено. Попробуй другое название, жанр или имя актёра.</p>
+            <div class="cards">
+            <article class="card" data-film="creator">
+                <div class="card-poster">
+                    <img src="../img/poster-creator.jpg" alt="Постер фильма «Создатель»">
+                    <div class="rating"><img src="../img/star.svg" alt="" width="10" height="10"> 8.1</div>
+                </div>
+                <div class="card-body">
+                    <div class="card-meta"><p>2024 • Фантастика</p><p>2 ч 13 мин</p></div>
+                    <h3>Создатель</h3>
+                    <p class="card-cast">Джон Дэвид Вашингтон, Джемма Чан</p>
+                    <button class="save-button" type="button">В мой список</button>
+                </div>
+            </article>
+
+            <article class="card" data-film="flower-moon">
+                <div class="card-poster">
+                    <img src="../img/poster-flower-moon.jpg" alt="Постер фильма «Убийцы цветочной луны»">
+                    <div class="rating"><img src="../img/star.svg" alt="" width="10" height="10"> 8.6</div>
+                </div>
+                <div class="card-body">
+                    <div class="card-meta"><p>2024 • Триллер</p><p>1 ч 58 мин</p></div>
+                    <h3>Убийцы цветочной луны</h3>
+                    <p class="card-cast">Леонардо ДиКаприо, Роберт Де Ниро</p>
+                    <button class="save-button" type="button">В мой список</button>
+                </div>
+            </article>
+
+            <article class="card" data-film="napoleon">
+                <div class="card-poster">
+                    <img src="../img/poster-napoleon.jpg" alt="Постер фильма «Наполеон»">
+                    <div class="rating"><img src="../img/star.svg" alt="" width="10" height="10"> 7.8</div>
+                </div>
+                <div class="card-body">
+                    <div class="card-meta"><p>2024 • Биография</p><p>2 ч 38 мин</p></div>
+                    <h3>Наполеон: Режиссерская версия</h3>
+                    <p class="card-cast">Хоакин Феникс, Ванесса Кирби</p>
+                    <button class="save-button" type="button">В мой список</button>
+                </div>
+            </article>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-head">
+                <h2 class="title title-pink">Культовые франшизы</h2>
+            </div>
+            <div class="franchises">
+                <article class="franchise" data-collection="potter">
+                    <img class="franchise-pic" src="../img/franchise-potter.jpg" alt="">
+                    <div class="franchise-body">
+                        <div class="chip chip-purple chip-small">8 фильмов в 4K</div>
+                        <h3>Гарри Поттер &amp; Волшебный мир</h3>
+                        <p><img src="../img/icon-magic.svg" alt="" width="13" height="13"> Марафон выходного дня</p>
+                        <button class="link franchise-button" type="button">Список фильмов</button>
+                        <ol class="franchise-list hide"></ol>
+                    </div>
+                </article>
+
+                <article class="franchise" data-collection="lotr">
+                    <img class="franchise-pic" src="../img/franchise-lotr.jpg" alt="">
+                    <div class="franchise-body">
+                        <div class="chip chip-teal chip-small">Расширенные версии</div>
+                        <h3>Властелин колец: Трилогия</h3>
+                        <p><img src="../img/icon-award.svg" alt="" width="6" height="12"> 17 премий Оскар</p>
+                        <button class="link franchise-button" type="button">Список фильмов</button>
+                        <ol class="franchise-list hide"></ol>
+                    </div>
+                </article>
+
+                <article class="franchise" data-collection="marvel">
+                    <img class="franchise-pic" src="../img/franchise-marvel.jpg" alt="">
+                    <div class="franchise-body">
+                        <div class="chip chip-purple chip-small">4 фильма о Мстителях</div>
+                        <h3>Сага Бесконечности: Marvel</h3>
+                        <p><img src="../img/icon-clock.svg" alt="" width="9" height="12"> Порядок выхода фильмов</p>
+                        <button class="link franchise-button" type="button">Список фильмов</button>
+                        <ol class="franchise-list hide"></ol>
+                    </div>
+                </article>
+
+                <article class="franchise" data-collection="wick">
+                    <img class="franchise-pic" src="../img/franchise-wick.jpg" alt="">
+                    <div class="franchise-body">
+                        <div class="chip chip-blue chip-small">Все 4 главы</div>
+                        <h3>Вселенная Джона Уика</h3>
+                        <p><img src="../img/icon-bolt.svg" alt="" width="9" height="11"> Бескомпромиссный экшн</p>
+                        <button class="link franchise-button" type="button">Список фильмов</button>
+                        <ol class="franchise-list hide"></ol>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div>
+                <a class="logo logo-small" href="../home/home.html"><img src="../img/logo-footer.svg" alt="" width="20" height="20"> Киносфера</a>
+                <p>Учебный каталог фильмов. Комнаты, список и рецензии хранятся в этом браузере.</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="../catalog/catalog.html">Каталог</a></li>
+                <li><a href="../rooms/rooms.html">Кинокомнаты</a></li>
+                <li><a href="../profile/profile.html">Профиль</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="catalog.js"></script>
+</body>
+</html>

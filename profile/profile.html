@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль — Киносфера</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=PT+Serif:wght@700&display=swap">
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a class="logo" href="../home/home.html">
+                <div class="logo-icon"><img src="../img/logo.svg" alt="" width="24" height="24"></div>
+                <div class="logo-text">Киносфера <small>онлайн-зал</small></div>
+            </a>
+            <button class="burger" type="button">☰</button>
+            <nav class="nav">
+                <ul class="menu">
+                    <li><a href="../home/home.html">Главная</a></li>
+                    <li><a href="../catalog/catalog.html">Подборки</a></li>
+                    <li><a href="../rooms/rooms.html">Комнаты</a></li>
+                    <li><a href="../profile/profile.html" class="active">Профиль</a></li>
+                </ul>
+            </nav>
+            <div class="header-tools">
+                <a class="button button-teal" href="../rooms/rooms.html"><img src="../img/group.svg" alt="" width="16" height="12"> Создать комнату</a>
+                <a href="../profile/profile.html"><img class="avatar" src="../img/avatar.jpg" alt="Ваш профиль" width="36" height="36"></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container main">
+        <section class="profile-card">
+            <img class="profile-avatar" src="../img/avatar.jpg" alt="Аватар">
+            <div class="profile-info">
+                <h1 class="profile-name">Зритель</h1>
+                <p class="section-sub">Имя видно в кинокомнатах и под рецензиями</p>
+            </div>
+            <form class="name-form">
+                <input name="name" type="text" placeholder="Твоё имя">
+                <button class="button button-teal" type="submit">Сохранить имя</button>
+            </form>
+            <p class="error name-error hide">Введи имя.</p>
+        </section>
+
+        <section>
+            <div class="section-head">
+                <h2 class="title">Мой список</h2>
+            </div>
+            <p class="empty-text saved-empty">Список пока пуст. Добавь фильм в подборках.</p>
+            <ul class="saved-list"></ul>
+        </section>
+
+        <section>
+            <div class="section-head">
+                <h2 class="title title-blue">Мои рецензии</h2>
+                <button class="button button-dark button-small open-review-form" type="button"><img src="../img/pencil.svg" alt="" width="12" height="12"> Написать рецензию</button>
+            </div>
+            <p class="empty-text reviews-empty">Ты ещё не написал ни одной рецензии.</p>
+            <div class="reviews-grid"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div>
+                <a class="logo logo-small" href="../home/home.html"><img src="../img/logo-footer.svg" alt="" width="20" height="20"> Киносфера</a>
+                <p>Учебный каталог фильмов. Комнаты, список и рецензии хранятся в этом браузере.</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="../catalog/catalog.html">Каталог</a></li>
+                <li><a href="../rooms/rooms.html">Кинокомнаты</a></li>
+                <li><a href="../profile/profile.html">Профиль</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <dialog class="modal review-modal">
+        <form class="modal-form review-form">
+            <h2>Написать рецензию</h2>
+            <label class="modal-field">Фильм <input name="film" placeholder="Дюна: Часть вторая"></label>
+            <label class="modal-field">Рецензия <textarea name="text" rows="4"></textarea></label>
+            <p class="error hide">Напиши название фильма и текст рецензии.</p>
+            <div class="modal-buttons">
+                <button class="button button-teal" type="submit">Сохранить рецензию</button>
+                <button class="button button-ghost close-modal" type="button">Отмена</button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="profile.js"></script>
+</body>
+</html>

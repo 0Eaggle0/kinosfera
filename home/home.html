@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная — Киносфера</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=PT+Serif:wght@700&display=swap">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a class="logo" href="../home/home.html">
+                <div class="logo-icon"><img src="../img/logo.svg" alt="" width="24" height="24"></div>
+                <div class="logo-text">Киносфера <small>онлайн-зал</small></div>
+            </a>
+            <button class="burger" type="button">☰</button>
+            <nav class="nav">
+                <ul class="menu">
+                    <li><a href="../home/home.html" class="active">Главная</a></li>
+                    <li><a href="../catalog/catalog.html">Подборки</a></li>
+                    <li><a href="../rooms/rooms.html">Комнаты</a></li>
+                    <li><a href="../profile/profile.html">Профиль</a></li>
+                </ul>
+            </nav>
+            <div class="header-tools">
+                <a class="button button-teal" href="../rooms/rooms.html"><img src="../img/group.svg" alt="" width="16" height="12"> Создать комнату</a>
+                <a href="../profile/profile.html"><img class="avatar" src="../img/avatar.jpg" alt="Ваш профиль" width="36" height="36"></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container main">
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-tags">
+                    <div class="chip chip-purple">Премьера недели</div>
+                    <div class="chip">Фантастика</div>
+                    <div class="chip">Приключения</div>
+                    <div class="chip chip-teal"><img src="../img/star-kp.svg" alt="" width="12" height="11"> 8.9 Кинопоиск</div>
+                    <p class="hero-meta">2 ч 46 мин • 16+</p>
+                </div>
+                <h1>Дюна: Часть вторая</h1>
+                <p class="hero-text">Герцог Пол Атрейдес объединяется с фременами, чтобы отомстить заговорщикам, уничтожившим его семью. Оказавшись перед выбором между любовью всей жизни и судьбой вселенной, он пытается предотвратить ужасное будущее.</p>
+                <p class="hero-cast">В главных ролях: <b>Тимоти Шаламе</b> • <b>Зендея</b> • <b>Ребекка Фергюсон</b> • <b>Хавьер Бардем</b></p>
+                <div class="hero-buttons">
+                    <a class="button button-teal" href="../catalog/catalog.html">Весь каталог</a>
+                    <a class="button button-ghost" href="../rooms/rooms.html"><img src="../img/room.svg" alt="" width="15" height="15"> Создать комнату</a>
+                    <button class="round-button bookmark" type="button"><img src="../img/bookmark.svg" alt="В мой список" width="12" height="15"></button>
+                </div>
+            </div>
+            <img class="hero-poster" src="../img/hero-dune.jpg" alt="Кадр из фильма «Дюна: Часть вторая»">
+        </section>
+
+        <section class="mascot">
+            <div class="mascot-info">
+                <div class="mascot-icon"><img src="../img/mascot.svg" alt="Летучая мышь Бэтти" width="48" height="48"></div>
+                <div>
+                    <div class="chip chip-teal chip-small"><img src="../img/sparkle.svg" alt="" width="11" height="11"> Киномышь Бэтти рекомендует</div>
+                    <h2>Не знаешь, что посмотреть сегодня вечером?</h2>
+                    <p>Выбери одно или несколько настроений, и Бэтти подберёт фильм.</p>
+                </div>
+            </div>
+            <div class="moods">
+                <button class="mood" type="button" data-mood="adventure">🍿 На одном дыхании</button>
+                <button class="mood" type="button" data-mood="thriller">🕯️ Мрачный триллер</button>
+                <button class="mood" type="button" data-mood="space">🚀 Космическая сага</button>
+                <button class="mood" type="button" data-mood="group">🍕 Для шумной компании</button>
+            </div>
+            <button class="button button-teal recommend-button" type="button">Подобрать <img src="../img/arrow-right.svg" alt="" width="9" height="9"></button>
+            <p class="mood-hint"></p>
+            <ul class="recommend-list"></ul>
+        </section>
+
+        <section class="reviews">
+            <div class="section-head">
+                <div>
+                    <h2 class="title title-blue">Свежие отзывы и рецензии</h2>
+                    <p class="section-sub">Что пишут зрители Киносферы</p>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <article class="review">
+                    <div class="review-top">
+                        <div class="chip chip-small">Дюна: Часть вторая</div>
+                        <p class="stars">★★★★★ 10/10</p>
+                    </div>
+                    <p class="review-text">«Визуальный размах Вильнёва впечатляет. Кадры пустыни и музыка отлично дополняют друг друга».</p>
+                    <div class="review-author">
+                        <img src="../img/review-1.jpg" alt="" width="28" height="28">
+                        <p><b>Михаил Белов</b> Кинокритик</p>
+                    </div>
+                </article>
+
+                <article class="review">
+                    <div class="review-top">
+                        <div class="chip chip-small">Бедные-несчастные</div>
+                        <p class="stars">★★★★☆ 9/10</p>
+                    </div>
+                    <p class="review-text">«Эмма Стоун выдала невероятный перформанс. Костюмы, юмор и декорации в стиле ретрофутуризма».</p>
+                    <div class="review-author">
+                        <img src="../img/review-2.jpg" alt="" width="28" height="28">
+                        <p><b>Екатерина Волкова</b> Премиум-зритель</p>
+                    </div>
+                </article>
+
+                <article class="review">
+                    <div class="review-top">
+                        <div class="chip chip-small">Анатомия падения</div>
+                        <p class="stars">★★★★☆ 8.8/10</p>
+                    </div>
+                    <p class="review-text">«Тончайшая судебная драма, которая держит в напряжении до последнего кадра».</p>
+                    <div class="review-author">
+                        <img src="../img/review-3.jpg" alt="" width="28" height="28">
+                        <p><b>Даниил Романов</b> Киноклуб «Полуночники»</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div>
+                <a class="logo logo-small" href="../home/home.html"><img src="../img/logo-footer.svg" alt="" width="20" height="20"> Киносфера</a>
+                <p>Учебный каталог фильмов. Комнаты, список и рецензии хранятся в этом браузере.</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="../catalog/catalog.html">Каталог</a></li>
+                <li><a href="../rooms/rooms.html">Кинокомнаты</a></li>
+                <li><a href="../profile/profile.html">Профиль</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="home.js"></script>
+</body>
+</html>

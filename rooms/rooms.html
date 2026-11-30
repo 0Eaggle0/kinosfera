@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Комнаты — Киносфера</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=PT+Serif:wght@700&display=swap">
+    <link rel="stylesheet" href="rooms.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a class="logo" href="../home/home.html">
+                <div class="logo-icon"><img src="../img/logo.svg" alt="" width="24" height="24"></div>
+                <div class="logo-text">Киносфера <small>онлайн-зал</small></div>
+            </a>
+            <button class="burger" type="button">☰</button>
+            <nav class="nav">
+                <ul class="menu">
+                    <li><a href="../home/home.html">Главная</a></li>
+                    <li><a href="../catalog/catalog.html">Подборки</a></li>
+                    <li><a href="../rooms/rooms.html" class="active">Комнаты</a></li>
+                    <li><a href="../profile/profile.html">Профиль</a></li>
+                </ul>
+            </nav>
+            <div class="header-tools">
+                <a class="button button-teal" href="../rooms/rooms.html"><img src="../img/group.svg" alt="" width="16" height="12"> Создать комнату</a>
+                <a href="../profile/profile.html"><img class="avatar" src="../img/avatar.jpg" alt="Ваш профиль" width="36" height="36"></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container main">
+        <section class="rooms-panel">
+            <div class="rooms-head">
+                <div class="rooms-mascot"><img src="../img/mascot-small.svg" alt="" width="24" height="24"></div>
+                <div class="rooms-head-text">
+                    <h2>Кинокомнаты</h2>
+                    <p>Смотрим кино вместе. Комнаты хранятся в этом браузере.</p>
+                </div>
+                <button class="button button-teal open-room-form" type="button"><img src="../img/plus-circle.svg" alt="" width="15" height="15"> Создать комнату</button>
+            </div>
+
+            <div class="tabs">
+                <button class="tab active" type="button" data-tab="room-list"><img src="../img/tab-rooms.svg" alt="" width="12" height="12"> Комнаты</button>
+                <button class="tab" type="button" data-tab="member-list"><img src="../img/tab-friends.svg" alt="" width="16" height="8"> Участники</button>
+            </div>
+
+            <div class="room-list">
+                <article class="room" data-id="interstellar">
+                    <img class="room-avatar" src="../img/room-interstellar.jpg" alt="Постер «Интерстеллар»">
+                    <div class="room-info">
+                        <h3>Интерстеллар</h3>
+                        <p>Ведущий: <b>Артём</b></p>
+                    </div>
+                    <button class="button button-teal button-small join-button" type="button">Войти</button>
+                </article>
+
+                <article class="room" data-id="bladerunner">
+                    <img class="room-avatar" src="../img/room-bladerunner.jpg" alt="Постер «Бегущий по лезвию 2049»">
+                    <div class="room-info">
+                        <h3>Бегущий по лезвию 2049</h3>
+                        <p>Ведущая: <b>София</b></p>
+                    </div>
+                    <button class="button button-teal button-small join-button" type="button">Войти</button>
+                </article>
+            </div>
+
+            <ul class="member-list hide"></ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div>
+                <a class="logo logo-small" href="../home/home.html"><img src="../img/logo-footer.svg" alt="" width="20" height="20"> Киносфера</a>
+                <p>Учебный каталог фильмов. Комнаты, список и рецензии хранятся в этом браузере.</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="../catalog/catalog.html">Каталог</a></li>
+                <li><a href="../rooms/rooms.html">Кинокомнаты</a></li>
+                <li><a href="../profile/profile.html">Профиль</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <dialog class="modal room-modal">
+        <form class="modal-form room-form">
+            <h2>Создать комнату</h2>
+            <label class="modal-field">Название комнаты <input name="title" placeholder="Киновечер у Ани"></label>
+            <label class="modal-field">Твоё имя <input name="name" placeholder="Аня"></label>
+            <label class="modal-field">Фильм <input name="film" placeholder="Интерстеллар"></label>
+            <p class="small">Комната сохранится в этом браузере.</p>
+            <p class="error hide">Заполни название, имя и фильм.</p>
+            <div class="modal-buttons">
+                <button class="button button-teal" type="submit">Создать</button>
+                <button class="button button-ghost close-modal" type="button">Отмена</button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="rooms.js"></script>
+</body>
+</html>
