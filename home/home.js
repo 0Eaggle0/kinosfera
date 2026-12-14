@@ -8,8 +8,8 @@ burger.addEventListener('click', function () {
 const films = [
     { id: 'dune', title: 'Дюна: Часть вторая', meta: 'Фантастика • 2 ч 46 мин', moods: ['adventure', 'space', 'group'] },
     { id: 'creator', title: 'Создатель', meta: 'Фантастика • 2 ч 13 мин', moods: ['adventure', 'group'] },
-    { id: 'flower-moon', title: 'Убийцы цветочной луны', meta: 'Триллер • 1 ч 58 мин', moods: ['thriller'] },
-    { id: 'napoleon', title: 'Наполеон: Режиссерская версия', meta: 'Биография • 2 ч 38 мин', moods: ['adventure'] },
+    { id: 'flower-moon', title: 'Убийцы цветочной луны', meta: 'Драма • 3 ч 26 мин', moods: ['thriller'] },
+    { id: 'napoleon', title: 'Наполеон', meta: 'Биография • 2 ч 38 мин', moods: ['adventure'] },
     { id: 'interstellar', title: 'Интерстеллар', meta: 'Фантастика • 2 ч 49 мин', moods: ['space', 'group'] },
     { id: 'bladerunner', title: 'Бегущий по лезвию 2049', meta: 'Фантастика • 2 ч 44 мин', moods: ['thriller', 'space'] }
 ];

@@ -160,6 +160,7 @@ roomForm.addEventListener('submit', function (event) {
         return;
     }
 
+    data.profile = name;
     data.rooms.push({ id: 'room-' + Date.now(), title: title, film: film, members: [name] });
     saveData(data);
     showRooms();
